@@ -1,0 +1,7 @@
+backend/src/main/resources/application.properties
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+.idea/
